@@ -1,0 +1,93 @@
+@font-face {
+    font-family:"Inter" ;
+    src: url("./assets/fonts/static/Inter-Regular.ttf")format("truetype");
+    font-weight: 400;
+}
+@font-face {
+    font-family:"Inter" ;
+    src: url("./assets/fonts/static/Inter-SemiBold.ttf")format("truetype");
+    font-weight: 600;
+}
+@font-face {
+    font-family:"Inter" ;
+    src: url("./assets/fonts/static/Inter-Bold.ttf")format("truetype");
+    font-weight: 700;
+}
+:root{
+    --Green:hsl(75, 94%, 57%);
+    --White:hsl(0, 0%, 100%);
+    --Grey-700:hsl(0, 0%, 20%);
+    --Grey-800:hsl(0, 0%, 12%);
+    --Grey-900: hsl(0, 0%, 8%);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--Grey-900);
+    min-height: 100vh;
+    padding: clamp(16px, 4vw, 32px);
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+}
+.social_profile_card{
+    width: 100%;
+    max-width: 320px;
+    background-color:var(--Grey-800);
+    padding: 24px;
+    border-radius: 12px; 
+}
+.social_profile{
+    text-align: center; 
+}
+.social_profile_img{
+    width: 88px;    
+    height: 100%;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+.social_profile_title{
+    color: var(--White);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.social_profile_text{
+    line-height: 2;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--Green);
+}
+.social_profile_subtext{
+    font-weight: 400;
+    color: var(--White);
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+.social_profile_buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.social_profile_button{
+    border: none;
+    color: var(--White);
+    background-color:var(--Grey-700);
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+    
+    transition: background-color 0.2s, color 0.2s;
+    text-decoration: none;
+    text-align: center;
+}
+.social_profile_button:hover{
+    background-color: var(--Green);
+    color: var(--Grey-900);
+    cursor: pointer;
+}
